@@ -6,6 +6,7 @@ import "./App.css";
 import NavBar from "./components/NavBar.jsx";
 import Title from './ui/Title.jsx';
 import SearchBar from "./components/SearchBar.jsx";
+import DoctorCard from "./components/DoctorCard.jsx";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <NavBar />
       <Title/>
       <SearchBar/>
+      <DoctorCard/>
     </div>
   );
 }
